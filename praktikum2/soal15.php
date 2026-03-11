@@ -1,0 +1,10 @@
+<?php
+function Halo(int $x = 0, $y - 0) {
+    return $x + $y;
+}
+//Melakukan echo kepada hasil pemanggilan fungsi
+echo halo(5,4);
+//Melakukan assign nilai return dari fungsi kepada variable
+$z = Halo(2,2);
+echo ("\n$z");
+?>
